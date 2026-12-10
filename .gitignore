@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+*.db
+*.sqlite3
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Env & Secrets
+.env
+.env.local
+
+# Logs
+*.log
+
+# Keep ML artifact directory structure, ignore retrained local bundles if desired
+# (Committed baseline model is fine or generated via seed script)

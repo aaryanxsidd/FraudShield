@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-size: clamp(14px, 0.2vw + 13.5px, 16px);
+    overflow-x: clip;
+  }
+
+  body {
+    @apply bg-[#060b16] text-slate-100 font-sans min-h-screen;
+    overflow-x: clip;
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-slate-950;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-slate-700 rounded-full hover:bg-slate-600;
+  }
+}
+
+@layer components {
+  .fs-card {
+    @apply bg-slate-900/80 border border-slate-800/90 rounded-xl shadow-lg shadow-black/20 backdrop-blur-sm min-w-0;
+  }
+  .fs-input {
+    @apply w-full min-h-[38px] rounded-lg bg-slate-950/90 border border-slate-700/80 px-3 py-2 text-sm text-slate-100 placeholder-slate-500 focus:outline-none focus:border-cyan-500 focus:ring-1 focus:ring-cyan-500/40 transition;
+  }
+  .fs-btn-primary {
+    @apply inline-flex items-center justify-center gap-2 min-h-[38px] rounded-lg bg-cyan-600 hover:bg-cyan-500 disabled:opacity-50 disabled:cursor-not-allowed px-3.5 sm:px-4 py-2 text-sm font-medium text-white shadow-sm shadow-cyan-950/50 transition whitespace-nowrap;
+  }
+  .fs-btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 min-h-[38px] rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 disabled:opacity-50 disabled:cursor-not-allowed px-3.5 sm:px-4 py-2 text-sm font-medium text-slate-200 transition whitespace-nowrap;
+  }
+  .fs-page-title {
+    @apply text-xl sm:text-2xl font-bold tracking-tight text-white;
+  }
+  .fs-page-subtitle {
+    @apply text-xs sm:text-sm text-slate-400 mt-0.5;
+  }
+}
